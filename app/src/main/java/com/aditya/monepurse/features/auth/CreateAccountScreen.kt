@@ -85,7 +85,6 @@ fun CreateAccountScreen(
                     }
                 },
                 colors = TopAppBarDefaults.centerAlignedTopAppBarColors(containerColor = BackgroundWhite)
-                // windowInsets removed because Scaffold's systemBarsPadding handles the top edge automatically now
             )
         },
         containerColor = BackgroundWhite,
@@ -304,7 +303,6 @@ fun CreateAccountScreen(
                         fontWeight = FontWeight.Bold,
                         color = BrandDark,
                         fontSize = 14.sp,
-                        // Reduced from 16.dp to 8.dp (or remove the modifier completely for minimum padding)
                         modifier = Modifier.padding(end = 1.dp)
                     )
                 },
